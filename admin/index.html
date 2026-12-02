@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dark Pattern Detector · Admin</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <div>
+        <h1>Dark Pattern Detector</h1>
+        <p class="muted">Review feedback, grow the dataset, rebuild the rules and compare versions.</p>
+      </div>
+      <form id="token-form" class="token">
+        <label for="token">Admin token</label>
+        <input id="token" type="password" autocomplete="off" placeholder="X-Admin-Token" />
+        <button type="submit">Save</button>
+      </form>
+    </header>
+
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="feedback" aria-selected="true">Feedback review</button>
+      <button role="tab" data-tab="models">Model versions</button>
+      <button role="tab" data-tab="dataset">Dataset</button>
+      <button role="tab" data-tab="scans">Detection history</button>
+    </nav>
+
+    <p id="notice" class="notice" role="status" hidden></p>
+
+    <section id="tab-feedback" class="panel">
+      <div class="panel-head">
+        <h2>Feedback</h2>
+        <select id="feedback-status" aria-label="Show">
+          <option value="pending">Waiting for review</option>
+          <option value="approved">Approved</option>
+          <option value="rejected">Rejected</option>
+          <option value="">All</option>
+        </select>
+      </div>
+      <p class="muted small">
+        Nothing users send counts until you approve it. Approved text joins the training set with the label you pick;
+        the detector changes only when you rebuild.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Report</th>
+            <th>Text</th>
+            <th>Checks</th>
+            <th>Label to learn</th>
+            <th>Decision</th>
+          </tr>
+        </thead>
+        <tbody id="feedback-rows"></tbody>
+      </table>
+    </section>
+
+    <section id="tab-models" class="panel" hidden>
+      <div class="panel-head">
+        <h2>Model versions</h2>
+        <button id="rebuild" class="primary" type="button">Rebuild from the dataset</button>
+      </div>
+      <p class="muted small">
+        Each version is the rules plus every approved example up to its build. Scores come from a fixed test set that is
+        never trained on.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Version</th>
+            <th>Built</th>
+            <th class="num">Training examples</th>
+            <th class="num">Precision</th>
+            <th class="num">Recall</th>
+            <th class="num">F1</th>
+            <th class="num">Accuracy</th>
+            <th>Notes</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="model-rows"></tbody>
+      </table>
+    </section>
+
+    <section id="tab-dataset" class="panel" hidden>
+      <div class="panel-head">
+        <h2>Dataset</h2>
+        <select id="dataset-split" aria-label="Split">
+          <option value="train">Training (from approved feedback)</option>
+          <option value="test">Test (fixed, never trained on)</option>
+        </select>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Text</th>
+            <th>Label</th>
+            <th>Source</th>
+            <th>Added</th>
+          </tr>
+        </thead>
+        <tbody id="dataset-rows"></tbody>
+      </table>
+    </section>
+
+    <section id="tab-scans" class="panel" hidden>
+      <h2>Detection history</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>When</th>
+            <th>Site</th>
+            <th>Page</th>
+            <th>Model</th>
+            <th>Found</th>
+          </tr>
+        </thead>
+        <tbody id="scan-rows"></tbody>
+      </table>
+    </section>
+
+    <script src="admin.js" type="module"></script>
+  </body>
+</html>

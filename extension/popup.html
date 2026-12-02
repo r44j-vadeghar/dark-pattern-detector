@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Dark Pattern Detector</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div>
+        <h1>Dark Pattern Detector</h1>
+        <p id="host" class="muted">This page</p>
+      </div>
+      <span id="model" class="pill" hidden></span>
+    </header>
+
+    <button id="scan" class="primary" type="button">
+      <span class="spinner" aria-hidden="true"></span>
+      <span id="scan-label">Scan this page</span>
+    </button>
+    <div id="message" class="message" role="status" aria-live="polite" hidden></div>
+
+    <section id="summary" class="box" hidden>
+      <div class="box-head">
+        <strong id="total"></strong>
+        <span id="risk" class="risk"></span>
+      </div>
+      <ul id="counts" class="counts"></ul>
+      <p id="history" class="box-foot"></p>
+    </section>
+
+    <section id="findings" class="box" hidden>
+      <div class="box-head">
+        <strong>Findings</strong><span class="muted small">Click one to see it on the page</span>
+      </div>
+      <ol id="results" class="results"></ol>
+    </section>
+
+    <details id="missed" class="box">
+      <summary class="box-head">Report one it missed</summary>
+      <div class="missed-body">
+        <p class="muted small">Select the text on the page, then:</p>
+        <button id="use-selection" type="button" class="secondary wide">Use selected text</button>
+        <label for="missed-text">Text</label>
+        <textarea id="missed-text" rows="2" maxlength="300"></textarea>
+        <label for="missed-category">Category</label>
+        <select id="missed-category"></select>
+        <button id="send-missed" type="button" class="secondary wide">Send for review</button>
+        <p id="missed-status" class="small" role="status" aria-live="polite"></p>
+      </div>
+    </details>
+
+    <template id="detection-template">
+      <li class="detection">
+        <button class="jump" type="button" title="Show on the page">
+          <span class="cat"><span class="dot" aria-hidden="true"></span><span class="cat-name"></span></span>
+          <span class="conf"></span>
+        </button>
+        <p class="text"></p>
+        <ul class="reasons"></ul>
+        <div class="feedback" role="group" aria-label="Is this right?">
+          <button type="button" data-kind="correct">Correct</button>
+          <button type="button" data-kind="incorrect">Not a dark pattern</button>
+          <button type="button" data-kind="wrong_category">Wrong category</button>
+        </div>
+        <div class="recategorise" hidden>
+          <select aria-label="Right category"></select>
+          <button type="button" class="send-category secondary">Send</button>
+        </div>
+        <p class="sent small" hidden></p>
+      </li>
+    </template>
+
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>

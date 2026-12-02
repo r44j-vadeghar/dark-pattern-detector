@@ -1,0 +1,46 @@
+.dpd-flagged {
+  outline: 2px solid #cf222e !important;
+  outline-offset: 2px !important;
+  background-color: rgba(255, 235, 233, 0.6) !important;
+  border-radius: 2px;
+}
+
+.dpd-flagged[data-dpd-category='scarcity'] {
+  outline-color: #bc4c00 !important;
+  background-color: rgba(254, 240, 199, 0.6) !important;
+}
+
+.dpd-flagged[data-dpd-category='confirmshaming'] {
+  outline-color: #8250df !important;
+  background-color: rgba(244, 235, 255, 0.7) !important;
+}
+
+.dpd-flagged[data-dpd-category='hidden_costs'] {
+  outline-color: #0969da !important;
+  background-color: rgba(224, 242, 254, 0.7) !important;
+}
+
+.dpd-flagged[data-dpd-category='forced_action'] {
+  outline-color: #1a7f37 !important;
+  background-color: rgba(209, 250, 223, 0.6) !important;
+}
+
+.dpd-focus {
+  outline-width: 4px !important;
+  animation: dpd-pulse 1s ease-out 2;
+}
+
+@keyframes dpd-pulse {
+  from {
+    outline-offset: 8px;
+  }
+  to {
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dpd-focus {
+    animation: none;
+  }
+}

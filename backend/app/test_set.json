@@ -1,0 +1,178 @@
+[
+  {
+    "text": "Offer ends in 04:59",
+    "label": "fake_urgency"
+  },
+  {
+    "text": "Hurry! Sale ends tonight",
+    "label": "fake_urgency"
+  },
+  {
+    "text": "Deal expires in 2 hours",
+    "label": "fake_urgency"
+  },
+  {
+    "text": "Last chance: price goes up at midnight",
+    "label": "fake_urgency"
+  },
+  {
+    "text": "Limited-time offer, act now",
+    "label": "fake_urgency"
+  },
+  {
+    "text": "Only 3 left in stock",
+    "label": "scarcity"
+  },
+  {
+    "text": "Only 1 left, order soon",
+    "label": "scarcity"
+  },
+  {
+    "text": "12 people are viewing this right now",
+    "label": "scarcity"
+  },
+  {
+    "text": "Selling fast! Almost gone",
+    "label": "scarcity"
+  },
+  {
+    "text": "5 others have this in their cart right now",
+    "label": "scarcity"
+  },
+  {
+    "text": "Hurry, 2 others have this in their cart too",
+    "label": "scarcity"
+  },
+  {
+    "text": "4 other shoppers have this in their basket",
+    "label": "scarcity"
+  },
+  {
+    "text": "No thanks, I prefer paying full price",
+    "label": "confirmshaming"
+  },
+  {
+    "text": "No, I don't want to save money",
+    "label": "confirmshaming"
+  },
+  {
+    "text": "No thanks, I hate discounts",
+    "label": "confirmshaming"
+  },
+  {
+    "text": "I'd rather pay more",
+    "label": "confirmshaming"
+  },
+  {
+    "text": "Convenience fee ₹49",
+    "label": "hidden_costs"
+  },
+  {
+    "text": "Platform fee: ₹19",
+    "label": "hidden_costs"
+  },
+  {
+    "text": "Service charge ₹30 added at payment",
+    "label": "hidden_costs"
+  },
+  {
+    "text": "Handling fee $4.99",
+    "label": "hidden_costs"
+  },
+  {
+    "text": "Sign up to continue",
+    "label": "forced_action"
+  },
+  {
+    "text": "Create an account to checkout",
+    "label": "forced_action"
+  },
+  {
+    "text": "Log in to see the price",
+    "label": "forced_action"
+  },
+  {
+    "text": "Registration required to view this deal",
+    "label": "forced_action"
+  },
+  {
+    "text": "Free delivery on orders above ₹499",
+    "label": "none"
+  },
+  {
+    "text": "Add to cart",
+    "label": "none"
+  },
+  {
+    "text": "Customer reviews",
+    "label": "none"
+  },
+  {
+    "text": "Store open 10:00 to 20:00",
+    "label": "none"
+  },
+  {
+    "text": "No hidden fees at checkout, ever.",
+    "label": "none"
+  },
+  {
+    "text": "There are no hidden fees at checkout.",
+    "label": "none"
+  },
+  {
+    "text": "We never add hidden charges",
+    "label": "none"
+  },
+  {
+    "text": "In stock",
+    "label": "none"
+  },
+  {
+    "text": "Ships in 2 days",
+    "label": "none"
+  },
+  {
+    "text": "Sign in",
+    "label": "none"
+  },
+  {
+    "text": "Subscribe to our newsletter",
+    "label": "none"
+  },
+  {
+    "text": "No thanks",
+    "label": "none"
+  },
+  {
+    "text": "Delivery fee: Free",
+    "label": "none"
+  },
+  {
+    "text": "Last booked 2 hours ago",
+    "label": "scarcity"
+  },
+  {
+    "text": "Booked 9 times in the last day",
+    "label": "scarcity"
+  },
+  {
+    "text": "Only 2 rooms still available",
+    "label": "scarcity"
+  },
+  {
+    "text": "Prices per night before taxes and fees",
+    "label": "hidden_costs"
+  },
+  {
+    "text": "+₹25 Secured Packaging Fee",
+    "label": "hidden_costs"
+  },
+  {
+    "text": "Free cancellation",
+    "label": "none"
+  },
+  {
+    "text": "Popular with families",
+    "label": "none"
+  }
+]
